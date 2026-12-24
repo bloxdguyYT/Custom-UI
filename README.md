@@ -43,3 +43,7 @@ export function initialize(options:{rebuild?:boolean}={}):void{if(state.initiali
 
 3. Make a Custom UI at: https://transcendent-choux-2ffaea.netlify.app
 4. Press Export JS and copy paste the outputted file in index.js in your worldcode
+
+  *optional*:
+
+5. to make the code not only show up when joining but when you want it to show up, change when menu.setupPlayer(id) is called
